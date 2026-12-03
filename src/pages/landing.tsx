@@ -76,7 +76,7 @@ export function LandingPage() {
               Built for modern software teams
             </div>
             <h1 className="max-w-3xl text-4xl font-semibold tracking-tight text-balance md:text-6xl">
-              HR, on <span className="text-primary">autopilot</span>.
+              Leave, payroll and claims, <span className="text-primary">sorted</span>.
             </h1>
             <p className="max-w-xl text-lg text-muted-foreground text-balance">
               One simple platform for your team&apos;s leaves, payroll, and expense claims - so HR
@@ -84,7 +84,7 @@ export function LandingPage() {
             </p>
             <div className="flex flex-col gap-3 sm:flex-row">
               <Link to="/login" className={cn(buttonVariants({ size: "lg" }))}>
-                Log in to your workspace
+                Open your workspace
                 <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
