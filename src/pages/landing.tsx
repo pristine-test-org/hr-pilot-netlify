@@ -73,10 +73,10 @@ export function LandingPage() {
           <div className="mx-auto flex max-w-6xl flex-col items-center gap-6 px-4 py-24 text-center md:px-6 md:py-32">
             <div className="inline-flex items-center gap-2 rounded-full border bg-muted/60 px-3 py-1 text-xs font-medium text-muted-foreground">
               <Sparkles className="h-3.5 w-3.5 text-primary" />
-              Built for modern software teams
+              Built for small software teams
             </div>
             <h1 className="max-w-3xl text-4xl font-semibold tracking-tight text-balance md:text-6xl">
-              HR, on <span className="text-primary">autopilot</span>.
+              Leave, payroll and claims, <span className="text-primary">sorted</span>.
             </h1>
             <p className="max-w-xl text-lg text-muted-foreground text-balance">
               One simple platform for your team&apos;s leaves, payroll, and expense claims - so HR
@@ -84,7 +84,7 @@ export function LandingPage() {
             </p>
             <div className="flex flex-col gap-3 sm:flex-row">
               <Link to="/login" className={cn(buttonVariants({ size: "lg" }))}>
-                Log in to your workspace
+                Open your workspace
                 <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
